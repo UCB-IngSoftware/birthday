@@ -1,8 +1,8 @@
-import { OurDate } from "./OurDate";
-import { InMemoryTransport } from "./InMemoryTransport";
-import { BirthdayService } from "./BirthdayService";
-import { EmployeesRepository } from "./EmployeesRepository";
-import { GreetingDelivery } from "./GreetingDelivery";
+import { OurDate } from "./domain/OurDate";
+import { InMemoryTransport } from "./infrastructure/InMemoryTransport";
+import { BirthdayService } from "./services/BirthdayService";
+import { EmployeesRepository } from "./infrastructure/EmployeesRepository";
+import { GreetingDelivery } from "./infrastructure/GreetingDelivery";
 
 describe("Acceptance", () => {
   const SMTP_PORT = 25;

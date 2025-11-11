@@ -320,9 +320,143 @@
     "testId": 8
   },
   {
-    "commitId": "HEAD",
+    "commitId": "98a66f411e34ca81075cdcfcb0382bd8c524f900",
     "commitName": "Refactoring: BirthdayService no tiene dependencias solo se inyectan",
     "commitTimestamp": 1762829232249,
     "testId": 8
+  },
+  {
+    "numPassedTests": 1,
+    "failedTests": 0,
+    "numTotalTests": 1,
+    "timestamp": 1762829335307,
+    "success": false,
+    "testId": 9
+  },
+  {
+    "numPassedTests": 1,
+    "failedTests": 0,
+    "numTotalTests": 1,
+    "timestamp": 1762829375350,
+    "success": false,
+    "testId": 9
+  },
+  {
+    "numPassedTests": 1,
+    "failedTests": 0,
+    "numTotalTests": 1,
+    "timestamp": 1762829405401,
+    "success": false,
+    "testId": 9
+  },
+  {
+    "numPassedTests": 1,
+    "failedTests": 0,
+    "numTotalTests": 1,
+    "timestamp": 1762829475215,
+    "success": false,
+    "testId": 9
+  },
+  {
+    "numPassedTests": 1,
+    "failedTests": 0,
+    "numTotalTests": 1,
+    "timestamp": 1762829541755,
+    "success": false,
+    "testId": 9
+  },
+  {
+    "numPassedTests": 1,
+    "failedTests": 0,
+    "numTotalTests": 1,
+    "timestamp": 1762829581765,
+    "success": false,
+    "testId": 9
+  },
+  {
+    "numPassedTests": 1,
+    "failedTests": 0,
+    "numTotalTests": 1,
+    "timestamp": 1762829605392,
+    "success": false,
+    "testId": 9
+  },
+  {
+    "numPassedTests": 1,
+    "failedTests": 3,
+    "numTotalTests": 4,
+    "timestamp": 1762829683460,
+    "success": false,
+    "testId": 9
+  },
+  {
+    "numPassedTests": 1,
+    "failedTests": 3,
+    "numTotalTests": 4,
+    "timestamp": 1762829701644,
+    "success": false,
+    "testId": 9
+  },
+  {
+    "numPassedTests": 1,
+    "failedTests": 3,
+    "numTotalTests": 4,
+    "timestamp": 1762829809208,
+    "success": false,
+    "testId": 9
+  },
+  {
+    "numPassedTests": 1,
+    "failedTests": 3,
+    "numTotalTests": 4,
+    "timestamp": 1762829953085,
+    "success": false,
+    "testId": 9
+  },
+  {
+    "numPassedTests": 4,
+    "failedTests": 0,
+    "numTotalTests": 4,
+    "timestamp": 1762829991556,
+    "success": false,
+    "testId": 9
+  },
+  {
+    "numPassedTests": 6,
+    "failedTests": 0,
+    "numTotalTests": 6,
+    "timestamp": 1762830096187,
+    "success": false,
+    "testId": 9
+  },
+  {
+    "numPassedTests": 9,
+    "failedTests": 0,
+    "numTotalTests": 9,
+    "timestamp": 1762830120744,
+    "success": true,
+    "testId": 9
+  },
+  {
+    "numPassedTests": 6,
+    "failedTests": 0,
+    "numTotalTests": 6,
+    "timestamp": 1762830148529,
+    "success": false,
+    "testId": 9
+  },
+  {
+    "numPassedTests": 9,
+    "failedTests": 0,
+    "numTotalTests": 9,
+    "timestamp": 1762830154607,
+    "success": true,
+    "testId": 9
+  },
+  {
+    "commitId": "HEAD",
+    "commitName": "Refactoring: se agrupan archivos en carpetas, tener cuidado con la ruta del archivo en EmployeeRepository",
+    "commitTimestamp": 1762830226252,
+    "testId": 9
   }
 ]

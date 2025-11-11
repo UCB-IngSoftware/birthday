@@ -1,6 +1,6 @@
 import fs from "fs";
 import path from "path";
-import { Employee } from "./Employee";
+import { Employee } from "../domain/Employee";
 
 export class EmployeesRepository {
   constructor(fileName) {
@@ -9,7 +9,7 @@ export class EmployeesRepository {
 
   getEmployeesByBirthdate(ourDate) {
     const data = fs.readFileSync(
-      path.resolve(__dirname, `${this.fileName}`), //`../${fileName}`),
+      path.resolve("../birthday/src/", `${this.fileName}`), //`../${fileName}`),
       "UTF-8"
     );
 

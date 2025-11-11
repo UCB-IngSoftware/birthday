@@ -152,17 +152,36 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "98a66f411e34ca81075cdcfcb0382bd8c524f900",
     "author": "Israel Antezana Rojas",
     "commit": {
       "date": "2025-11-11T02:47:11.000Z",
       "message": "Refactoring: BirthdayService no tiene dependencias solo se inyectan",
-      "url": "https://github.com/UCB-IngSoftware/birthday/commit/HEAD"
+      "url": "https://github.com/UCB-IngSoftware/birthday/commit/98a66f411e34ca81075cdcfcb0382bd8c524f900"
     },
     "stats": {
       "total": 2,
       "additions": 0,
       "deletions": 2,
+      "date": "2025-11-11"
+    },
+    "coverage": 93.62,
+    "test_count": 9,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Israel Antezana Rojas",
+    "commit": {
+      "date": "2025-11-11T03:03:45.000Z",
+      "message": "Refactoring: se agrupan archivos en carpetas, tener cuidado con la ruta del archivo en EmployeeRepository",
+      "url": "https://github.com/UCB-IngSoftware/birthday/commit/HEAD"
+    },
+    "stats": {
+      "total": 20,
+      "additions": 10,
+      "deletions": 10,
       "date": "2025-11-11"
     },
     "coverage": 93.62,
