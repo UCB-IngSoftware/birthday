@@ -208,9 +208,39 @@
     "testId": 4
   },
   {
-    "commitId": "HEAD",
+    "commitId": "2683b624e52a72b28873f2d4ea080d7d41a78b2f",
     "commitName": "Refactoring: extraer metodo envio de mensajes",
     "commitTimestamp": 1762827559197,
     "testId": 4
+  },
+  {
+    "numPassedTests": 6,
+    "failedTests": 3,
+    "numTotalTests": 9,
+    "timestamp": 1762827819894,
+    "success": false,
+    "testId": 5
+  },
+  {
+    "numPassedTests": 9,
+    "failedTests": 0,
+    "numTotalTests": 9,
+    "timestamp": 1762827861088,
+    "success": true,
+    "testId": 5
+  },
+  {
+    "numPassedTests": 9,
+    "failedTests": 0,
+    "numTotalTests": 9,
+    "timestamp": 1762827886991,
+    "success": true,
+    "testId": 5
+  },
+  {
+    "commitId": "HEAD",
+    "commitName": "Refactoring: move method a clase GreetingDelivery",
+    "commitTimestamp": 1762827926879,
+    "testId": 5
   }
 ]

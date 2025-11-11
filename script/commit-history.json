@@ -76,12 +76,12 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "2683b624e52a72b28873f2d4ea080d7d41a78b2f",
     "author": "Israel Antezana Rojas",
     "commit": {
       "date": "2025-11-11T02:19:18.000Z",
       "message": "Refactoring: extraer metodo envio de mensajes",
-      "url": "https://github.com/UCB-IngSoftware/birthday/commit/HEAD"
+      "url": "https://github.com/UCB-IngSoftware/birthday/commit/2683b624e52a72b28873f2d4ea080d7d41a78b2f"
     },
     "stats": {
       "total": 24,
@@ -90,6 +90,25 @@
       "date": "2025-11-11"
     },
     "coverage": 93.02,
+    "test_count": 9,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Israel Antezana Rojas",
+    "commit": {
+      "date": "2025-11-11T02:25:26.000Z",
+      "message": "Refactoring: move method a clase GreetingDelivery",
+      "url": "https://github.com/UCB-IngSoftware/birthday/commit/HEAD"
+    },
+    "stats": {
+      "total": 36,
+      "additions": 22,
+      "deletions": 14,
+      "date": "2025-11-11"
+    },
+    "coverage": 93.18,
     "test_count": 9,
     "failed_tests": 0,
     "conclusion": "success"
