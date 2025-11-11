@@ -268,9 +268,47 @@
     "testId": 6
   },
   {
-    "commitId": "HEAD",
+    "commitId": "8548301c15fe506e195f55bf2938315ec4804212",
     "commitName": "Refactoring: se inyecta dependencia de GreetingDelivery a BirthdayService",
     "commitTimestamp": 1762828407285,
     "testId": 6
+  },
+  {
+    "numPassedTests": 9,
+    "failedTests": 0,
+    "numTotalTests": 9,
+    "timestamp": 1762828439675,
+    "success": true,
+    "testId": 7
+  },
+  {
+    "numPassedTests": 6,
+    "failedTests": 3,
+    "numTotalTests": 9,
+    "timestamp": 1762828945619,
+    "success": false,
+    "testId": 7
+  },
+  {
+    "numPassedTests": 6,
+    "failedTests": 3,
+    "numTotalTests": 9,
+    "timestamp": 1762829020802,
+    "success": false,
+    "testId": 7
+  },
+  {
+    "numPassedTests": 9,
+    "failedTests": 0,
+    "numTotalTests": 9,
+    "timestamp": 1762829140743,
+    "success": true,
+    "testId": 7
+  },
+  {
+    "commitId": "HEAD",
+    "commitName": "Refactoring: Se envian parametros de sendGreetings al constructor",
+    "commitTimestamp": 1762829185935,
+    "testId": 7
   }
 ]

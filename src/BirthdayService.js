@@ -6,15 +6,10 @@ export class BirthdayService {
     this.greetingDelivery = greetingDelivery;
   }
 
-  sendGreetings(ourDate, smtpUrl, smtpPort, transport) {
+  sendGreetings(ourDate) {
     const employees = this.employeesRepository.getEmployeesByBirthdate(ourDate);
     employees.forEach((employee) => {
-      this.greetingDelivery.sendGreetingToEmployee(
-        employee,
-        smtpUrl,
-        smtpPort,
-        transport
-      );
+      this.greetingDelivery.sendGreetingToEmployee(employee);
     });
   }
 }
