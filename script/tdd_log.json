@@ -8,9 +8,455 @@
     "testId": 0
   },
   {
-    "commitId": "HEAD",
+    "commitId": "c0278edc3373e4fddda180db01848299cd77639f",
     "commitName": "feat: birthday service",
     "commitTimestamp": 1762575411893,
     "testId": 0
+  },
+  {
+    "numPassedTests": 9,
+    "failedTests": 0,
+    "numTotalTests": 9,
+    "timestamp": 1762823218599,
+    "success": true,
+    "testId": 1
+  },
+  {
+    "numPassedTests": 6,
+    "failedTests": 3,
+    "numTotalTests": 9,
+    "timestamp": 1762823608668,
+    "success": false,
+    "testId": 1
+  },
+  {
+    "numPassedTests": 6,
+    "failedTests": 3,
+    "numTotalTests": 9,
+    "timestamp": 1762823627482,
+    "success": false,
+    "testId": 1
+  },
+  {
+    "numPassedTests": 6,
+    "failedTests": 3,
+    "numTotalTests": 9,
+    "timestamp": 1762823649759,
+    "success": false,
+    "testId": 1
+  },
+  {
+    "numPassedTests": 6,
+    "failedTests": 3,
+    "numTotalTests": 9,
+    "timestamp": 1762823916324,
+    "success": false,
+    "testId": 1
+  },
+  {
+    "numPassedTests": 6,
+    "failedTests": 3,
+    "numTotalTests": 9,
+    "timestamp": 1762823936310,
+    "success": false,
+    "testId": 1
+  },
+  {
+    "numPassedTests": 9,
+    "failedTests": 0,
+    "numTotalTests": 9,
+    "timestamp": 1762823961849,
+    "success": true,
+    "testId": 1
+  },
+  {
+    "commitId": "388e41200d52eed95ce3edd5350c8a4299c671e7",
+    "commitName": "Refactoring: se extrae el metodo para obtener empleados cumpleañeros de archivo",
+    "commitTimestamp": 1762823999163,
+    "testId": 1
+  },
+  {
+    "numPassedTests": 6,
+    "failedTests": 3,
+    "numTotalTests": 9,
+    "timestamp": 1762824246785,
+    "success": false,
+    "testId": 2
+  },
+  {
+    "numPassedTests": 6,
+    "failedTests": 3,
+    "numTotalTests": 9,
+    "timestamp": 1762824291047,
+    "success": false,
+    "testId": 2
+  },
+  {
+    "numPassedTests": 6,
+    "failedTests": 3,
+    "numTotalTests": 9,
+    "timestamp": 1762824369067,
+    "success": false,
+    "testId": 2
+  },
+  {
+    "numPassedTests": 9,
+    "failedTests": 0,
+    "numTotalTests": 9,
+    "timestamp": 1762824405927,
+    "success": true,
+    "testId": 2
+  },
+  {
+    "numPassedTests": 9,
+    "failedTests": 0,
+    "numTotalTests": 9,
+    "timestamp": 1762824441505,
+    "success": true,
+    "testId": 2
+  },
+  {
+    "commitId": "25e804461379635f8e4afad6dddcc9a3f667b5a9",
+    "commitName": "Refactoring: move method a donde corresponde EmployeesRepository",
+    "commitTimestamp": 1762824500548,
+    "testId": 2
+  },
+  {
+    "numPassedTests": 6,
+    "failedTests": 3,
+    "numTotalTests": 9,
+    "timestamp": 1762825047132,
+    "success": false,
+    "testId": 3
+  },
+  {
+    "numPassedTests": 6,
+    "failedTests": 3,
+    "numTotalTests": 9,
+    "timestamp": 1762825122610,
+    "success": false,
+    "testId": 3
+  },
+  {
+    "numPassedTests": 8,
+    "failedTests": 1,
+    "numTotalTests": 9,
+    "timestamp": 1762825410273,
+    "success": false,
+    "testId": 3
+  },
+  {
+    "numPassedTests": 8,
+    "failedTests": 1,
+    "numTotalTests": 9,
+    "timestamp": 1762825756195,
+    "success": false,
+    "testId": 3
+  },
+  {
+    "numPassedTests": 8,
+    "failedTests": 1,
+    "numTotalTests": 9,
+    "timestamp": 1762825979763,
+    "success": false,
+    "testId": 3
+  },
+  {
+    "numPassedTests": 8,
+    "failedTests": 1,
+    "numTotalTests": 9,
+    "timestamp": 1762826005771,
+    "success": false,
+    "testId": 3
+  },
+  {
+    "numPassedTests": 9,
+    "failedTests": 0,
+    "numTotalTests": 9,
+    "timestamp": 1762826874327,
+    "success": true,
+    "testId": 3
+  },
+  {
+    "numPassedTests": 9,
+    "failedTests": 0,
+    "numTotalTests": 9,
+    "timestamp": 1762826927318,
+    "success": true,
+    "testId": 3
+  },
+  {
+    "commitId": "80919ba46d8d0223646b42ad43e71c03ef1e979a",
+    "commitName": "Refactoring: se inyecta dependencia de employeeeRepository a BirthdayService",
+    "commitTimestamp": 1762826956876,
+    "testId": 3
+  },
+  {
+    "numPassedTests": 9,
+    "failedTests": 0,
+    "numTotalTests": 9,
+    "timestamp": 1762827337017,
+    "success": true,
+    "testId": 4
+  },
+  {
+    "numPassedTests": 9,
+    "failedTests": 0,
+    "numTotalTests": 9,
+    "timestamp": 1762827481923,
+    "success": true,
+    "testId": 4
+  },
+  {
+    "commitId": "2683b624e52a72b28873f2d4ea080d7d41a78b2f",
+    "commitName": "Refactoring: extraer metodo envio de mensajes",
+    "commitTimestamp": 1762827559197,
+    "testId": 4
+  },
+  {
+    "numPassedTests": 6,
+    "failedTests": 3,
+    "numTotalTests": 9,
+    "timestamp": 1762827819894,
+    "success": false,
+    "testId": 5
+  },
+  {
+    "numPassedTests": 9,
+    "failedTests": 0,
+    "numTotalTests": 9,
+    "timestamp": 1762827861088,
+    "success": true,
+    "testId": 5
+  },
+  {
+    "numPassedTests": 9,
+    "failedTests": 0,
+    "numTotalTests": 9,
+    "timestamp": 1762827886991,
+    "success": true,
+    "testId": 5
+  },
+  {
+    "commitId": "005e551da085f0b1b2c6ea4fa436c110f844cd79",
+    "commitName": "Refactoring: move method a clase GreetingDelivery",
+    "commitTimestamp": 1762827926879,
+    "testId": 5
+  },
+  {
+    "numPassedTests": 6,
+    "failedTests": 3,
+    "numTotalTests": 9,
+    "timestamp": 1762828140278,
+    "success": false,
+    "testId": 6
+  },
+  {
+    "numPassedTests": 6,
+    "failedTests": 3,
+    "numTotalTests": 9,
+    "timestamp": 1762828221700,
+    "success": false,
+    "testId": 6
+  },
+  {
+    "numPassedTests": 9,
+    "failedTests": 0,
+    "numTotalTests": 9,
+    "timestamp": 1762828346618,
+    "success": true,
+    "testId": 6
+  },
+  {
+    "commitId": "8548301c15fe506e195f55bf2938315ec4804212",
+    "commitName": "Refactoring: se inyecta dependencia de GreetingDelivery a BirthdayService",
+    "commitTimestamp": 1762828407285,
+    "testId": 6
+  },
+  {
+    "numPassedTests": 9,
+    "failedTests": 0,
+    "numTotalTests": 9,
+    "timestamp": 1762828439675,
+    "success": true,
+    "testId": 7
+  },
+  {
+    "numPassedTests": 6,
+    "failedTests": 3,
+    "numTotalTests": 9,
+    "timestamp": 1762828945619,
+    "success": false,
+    "testId": 7
+  },
+  {
+    "numPassedTests": 6,
+    "failedTests": 3,
+    "numTotalTests": 9,
+    "timestamp": 1762829020802,
+    "success": false,
+    "testId": 7
+  },
+  {
+    "numPassedTests": 9,
+    "failedTests": 0,
+    "numTotalTests": 9,
+    "timestamp": 1762829140743,
+    "success": true,
+    "testId": 7
+  },
+  {
+    "commitId": "a87f8521f4fa3d301987a401c0d8ad5f39368bc9",
+    "commitName": "Refactoring: Se envian parametros de sendGreetings al constructor",
+    "commitTimestamp": 1762829185935,
+    "testId": 7
+  },
+  {
+    "numPassedTests": 9,
+    "failedTests": 0,
+    "numTotalTests": 9,
+    "timestamp": 1762829202827,
+    "success": true,
+    "testId": 8
+  },
+  {
+    "commitId": "98a66f411e34ca81075cdcfcb0382bd8c524f900",
+    "commitName": "Refactoring: BirthdayService no tiene dependencias solo se inyectan",
+    "commitTimestamp": 1762829232249,
+    "testId": 8
+  },
+  {
+    "numPassedTests": 1,
+    "failedTests": 0,
+    "numTotalTests": 1,
+    "timestamp": 1762829335307,
+    "success": false,
+    "testId": 9
+  },
+  {
+    "numPassedTests": 1,
+    "failedTests": 0,
+    "numTotalTests": 1,
+    "timestamp": 1762829375350,
+    "success": false,
+    "testId": 9
+  },
+  {
+    "numPassedTests": 1,
+    "failedTests": 0,
+    "numTotalTests": 1,
+    "timestamp": 1762829405401,
+    "success": false,
+    "testId": 9
+  },
+  {
+    "numPassedTests": 1,
+    "failedTests": 0,
+    "numTotalTests": 1,
+    "timestamp": 1762829475215,
+    "success": false,
+    "testId": 9
+  },
+  {
+    "numPassedTests": 1,
+    "failedTests": 0,
+    "numTotalTests": 1,
+    "timestamp": 1762829541755,
+    "success": false,
+    "testId": 9
+  },
+  {
+    "numPassedTests": 1,
+    "failedTests": 0,
+    "numTotalTests": 1,
+    "timestamp": 1762829581765,
+    "success": false,
+    "testId": 9
+  },
+  {
+    "numPassedTests": 1,
+    "failedTests": 0,
+    "numTotalTests": 1,
+    "timestamp": 1762829605392,
+    "success": false,
+    "testId": 9
+  },
+  {
+    "numPassedTests": 1,
+    "failedTests": 3,
+    "numTotalTests": 4,
+    "timestamp": 1762829683460,
+    "success": false,
+    "testId": 9
+  },
+  {
+    "numPassedTests": 1,
+    "failedTests": 3,
+    "numTotalTests": 4,
+    "timestamp": 1762829701644,
+    "success": false,
+    "testId": 9
+  },
+  {
+    "numPassedTests": 1,
+    "failedTests": 3,
+    "numTotalTests": 4,
+    "timestamp": 1762829809208,
+    "success": false,
+    "testId": 9
+  },
+  {
+    "numPassedTests": 1,
+    "failedTests": 3,
+    "numTotalTests": 4,
+    "timestamp": 1762829953085,
+    "success": false,
+    "testId": 9
+  },
+  {
+    "numPassedTests": 4,
+    "failedTests": 0,
+    "numTotalTests": 4,
+    "timestamp": 1762829991556,
+    "success": false,
+    "testId": 9
+  },
+  {
+    "numPassedTests": 6,
+    "failedTests": 0,
+    "numTotalTests": 6,
+    "timestamp": 1762830096187,
+    "success": false,
+    "testId": 9
+  },
+  {
+    "numPassedTests": 9,
+    "failedTests": 0,
+    "numTotalTests": 9,
+    "timestamp": 1762830120744,
+    "success": true,
+    "testId": 9
+  },
+  {
+    "numPassedTests": 6,
+    "failedTests": 0,
+    "numTotalTests": 6,
+    "timestamp": 1762830148529,
+    "success": false,
+    "testId": 9
+  },
+  {
+    "numPassedTests": 9,
+    "failedTests": 0,
+    "numTotalTests": 9,
+    "timestamp": 1762830154607,
+    "success": true,
+    "testId": 9
+  },
+  {
+    "commitId": "HEAD",
+    "commitName": "Refactoring: se agrupan archivos en carpetas, tener cuidado con la ruta del archivo en EmployeeRepository",
+    "commitTimestamp": 1762830226252,
+    "testId": 9
   }
 ]

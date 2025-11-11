@@ -1,13 +1,15 @@
 import fs from "fs";
 import path from "path";
-import { Employee } from "./Employee";
+import { Employee } from "../domain/Employee";
 
-export class BirthdayService {
-  constructor() {}
+export class EmployeesRepository {
+  constructor(fileName) {
+    this.fileName = fileName;
+  }
 
-  sendGreetings(ourDate, fileName, smtpUrl, smtpPort, transport) {
+  getEmployeesByBirthdate(ourDate) {
     const data = fs.readFileSync(
-      path.resolve(__dirname, `${fileName}`), //`../${fileName}`),
+      path.resolve("../birthday/src/", `${this.fileName}`), //`../${fileName}`),
       "UTF-8"
     );
 
@@ -17,18 +19,7 @@ export class BirthdayService {
     const employees = lines
       .map((line) => this.createEmployeeFromLine(line))
       .filter((employee) => employee.isBirthday(ourDate));
-
-    employees.forEach((employee) => {
-      const message = {
-        host: smtpUrl,
-        port: smtpPort,
-        from: "sender@here.com",
-        to: [employee.getEmail()],
-        subject: "Happy Birthday!",
-        text: `Happy Birthday, dear ${employee.getFirstName()}!`,
-      };
-      transport.sendMail(message);
-    });
+    return employees;
   }
 
   createEmployeeFromLine(line) {
