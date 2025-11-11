@@ -70,9 +70,55 @@
     "testId": 1
   },
   {
-    "commitId": "HEAD",
+    "commitId": "388e41200d52eed95ce3edd5350c8a4299c671e7",
     "commitName": "Refactoring: se extrae el metodo para obtener empleados cumpleañeros de archivo",
     "commitTimestamp": 1762823999163,
     "testId": 1
+  },
+  {
+    "numPassedTests": 6,
+    "failedTests": 3,
+    "numTotalTests": 9,
+    "timestamp": 1762824246785,
+    "success": false,
+    "testId": 2
+  },
+  {
+    "numPassedTests": 6,
+    "failedTests": 3,
+    "numTotalTests": 9,
+    "timestamp": 1762824291047,
+    "success": false,
+    "testId": 2
+  },
+  {
+    "numPassedTests": 6,
+    "failedTests": 3,
+    "numTotalTests": 9,
+    "timestamp": 1762824369067,
+    "success": false,
+    "testId": 2
+  },
+  {
+    "numPassedTests": 9,
+    "failedTests": 0,
+    "numTotalTests": 9,
+    "timestamp": 1762824405927,
+    "success": true,
+    "testId": 2
+  },
+  {
+    "numPassedTests": 9,
+    "failedTests": 0,
+    "numTotalTests": 9,
+    "timestamp": 1762824441505,
+    "success": true,
+    "testId": 2
+  },
+  {
+    "commitId": "HEAD",
+    "commitName": "Refactoring: move method a donde corresponde EmployeesRepository",
+    "commitTimestamp": 1762824500548,
+    "testId": 2
   }
 ]

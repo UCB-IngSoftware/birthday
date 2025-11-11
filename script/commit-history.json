@@ -19,12 +19,12 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "388e41200d52eed95ce3edd5350c8a4299c671e7",
     "author": "Israel Antezana Rojas",
     "commit": {
       "date": "2025-11-11T01:19:58.000Z",
       "message": "Refactoring: se extrae el metodo para obtener empleados cumpleañeros de archivo",
-      "url": "https://github.com/UCB-IngSoftware/birthday/commit/HEAD"
+      "url": "https://github.com/UCB-IngSoftware/birthday/commit/388e41200d52eed95ce3edd5350c8a4299c671e7"
     },
     "stats": {
       "total": 28,
@@ -33,6 +33,25 @@
       "date": "2025-11-11"
     },
     "coverage": 92.31,
+    "test_count": 9,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Israel Antezana Rojas",
+    "commit": {
+      "date": "2025-11-11T01:28:20.000Z",
+      "message": "Refactoring: move method a donde corresponde EmployeesRepository",
+      "url": "https://github.com/UCB-IngSoftware/birthday/commit/HEAD"
+    },
+    "stats": {
+      "total": 66,
+      "additions": 37,
+      "deletions": 29,
+      "date": "2025-11-11"
+    },
+    "coverage": 92.5,
     "test_count": 9,
     "failed_tests": 0,
     "conclusion": "success"
