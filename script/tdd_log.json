@@ -186,9 +186,31 @@
     "testId": 3
   },
   {
-    "commitId": "HEAD",
+    "commitId": "80919ba46d8d0223646b42ad43e71c03ef1e979a",
     "commitName": "Refactoring: se inyecta dependencia de employeeeRepository a BirthdayService",
     "commitTimestamp": 1762826956876,
     "testId": 3
+  },
+  {
+    "numPassedTests": 9,
+    "failedTests": 0,
+    "numTotalTests": 9,
+    "timestamp": 1762827337017,
+    "success": true,
+    "testId": 4
+  },
+  {
+    "numPassedTests": 9,
+    "failedTests": 0,
+    "numTotalTests": 9,
+    "timestamp": 1762827481923,
+    "success": true,
+    "testId": 4
+  },
+  {
+    "commitId": "HEAD",
+    "commitName": "Refactoring: extraer metodo envio de mensajes",
+    "commitTimestamp": 1762827559197,
+    "testId": 4
   }
 ]

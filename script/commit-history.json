@@ -57,12 +57,12 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "80919ba46d8d0223646b42ad43e71c03ef1e979a",
     "author": "Israel Antezana Rojas",
     "commit": {
       "date": "2025-11-11T02:09:16.000Z",
       "message": "Refactoring: se inyecta dependencia de employeeeRepository a BirthdayService",
-      "url": "https://github.com/UCB-IngSoftware/birthday/commit/HEAD"
+      "url": "https://github.com/UCB-IngSoftware/birthday/commit/80919ba46d8d0223646b42ad43e71c03ef1e979a"
     },
     "stats": {
       "total": 30,
@@ -71,6 +71,25 @@
       "date": "2025-11-11"
     },
     "coverage": 92.86,
+    "test_count": 9,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Israel Antezana Rojas",
+    "commit": {
+      "date": "2025-11-11T02:19:18.000Z",
+      "message": "Refactoring: extraer metodo envio de mensajes",
+      "url": "https://github.com/UCB-IngSoftware/birthday/commit/HEAD"
+    },
+    "stats": {
+      "total": 24,
+      "additions": 14,
+      "deletions": 10,
+      "date": "2025-11-11"
+    },
+    "coverage": 93.02,
     "test_count": 9,
     "failed_tests": 0,
     "conclusion": "success"
