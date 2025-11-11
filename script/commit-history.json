@@ -171,17 +171,36 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "28ac645ccbffd00635abdb4713766b53324fb3a2",
     "author": "Israel Antezana Rojas",
     "commit": {
       "date": "2025-11-11T03:03:45.000Z",
       "message": "Refactoring: se agrupan archivos en carpetas, tener cuidado con la ruta del archivo en EmployeeRepository",
-      "url": "https://github.com/UCB-IngSoftware/birthday/commit/HEAD"
+      "url": "https://github.com/UCB-IngSoftware/birthday/commit/28ac645ccbffd00635abdb4713766b53324fb3a2"
     },
     "stats": {
       "total": 20,
       "additions": 10,
       "deletions": 10,
+      "date": "2025-11-11"
+    },
+    "coverage": 93.62,
+    "test_count": 9,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Israel Antezana Rojas",
+    "commit": {
+      "date": "2025-11-11T03:51:03.000Z",
+      "message": "Refactoring: se anaden carpetas frontend y backend",
+      "url": "https://github.com/UCB-IngSoftware/birthday/commit/HEAD"
+    },
+    "stats": {
+      "total": 2,
+      "additions": 1,
+      "deletions": 1,
       "date": "2025-11-11"
     },
     "coverage": 93.62,

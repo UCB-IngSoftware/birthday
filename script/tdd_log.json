@@ -454,9 +454,71 @@
     "testId": 9
   },
   {
-    "commitId": "HEAD",
+    "commitId": "28ac645ccbffd00635abdb4713766b53324fb3a2",
     "commitName": "Refactoring: se agrupan archivos en carpetas, tener cuidado con la ruta del archivo en EmployeeRepository",
     "commitTimestamp": 1762830226252,
     "testId": 9
+  },
+  {
+    "numPassedTests": 9,
+    "failedTests": 0,
+    "numTotalTests": 9,
+    "timestamp": 1762831714010,
+    "success": true,
+    "testId": 10
+  },
+  {
+    "numPassedTests": 6,
+    "failedTests": 3,
+    "numTotalTests": 9,
+    "timestamp": 1762832787573,
+    "success": false,
+    "testId": 10
+  },
+  {
+    "numPassedTests": 6,
+    "failedTests": 0,
+    "numTotalTests": 6,
+    "timestamp": 1762832845084,
+    "success": false,
+    "testId": 10
+  },
+  {
+    "numPassedTests": 6,
+    "failedTests": 0,
+    "numTotalTests": 6,
+    "timestamp": 1762832891004,
+    "success": false,
+    "testId": 10
+  },
+  {
+    "numPassedTests": 6,
+    "failedTests": 0,
+    "numTotalTests": 6,
+    "timestamp": 1762832945007,
+    "success": false,
+    "testId": 10
+  },
+  {
+    "numPassedTests": 6,
+    "failedTests": 3,
+    "numTotalTests": 9,
+    "timestamp": 1762832973737,
+    "success": false,
+    "testId": 10
+  },
+  {
+    "numPassedTests": 9,
+    "failedTests": 0,
+    "numTotalTests": 9,
+    "timestamp": 1762833014655,
+    "success": true,
+    "testId": 10
+  },
+  {
+    "commitId": "HEAD",
+    "commitName": "Refactoring: se anaden carpetas frontend y backend",
+    "commitTimestamp": 1762833063747,
+    "testId": 10
   }
 ]

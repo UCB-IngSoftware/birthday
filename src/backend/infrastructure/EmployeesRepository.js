@@ -9,7 +9,7 @@ export class EmployeesRepository {
 
   getEmployeesByBirthdate(ourDate) {
     const data = fs.readFileSync(
-      path.resolve("../birthday/src/", `${this.fileName}`), //`../${fileName}`),
+      path.resolve("../birthday/src/backend", `${this.fileName}`), //`../${fileName}`),
       "UTF-8"
     );
 
