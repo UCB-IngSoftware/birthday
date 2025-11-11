@@ -1,11 +1,11 @@
 [
   {
-    "sha": "HEAD",
+    "sha": "c0278edc3373e4fddda180db01848299cd77639f",
     "author": "Israel Antezana Rojas",
     "commit": {
       "date": "2025-11-08T04:16:49.000Z",
       "message": "feat: birthday service",
-      "url": "https://github.com/UCB-IngSoftware/birthday/commit/HEAD"
+      "url": "https://github.com/UCB-IngSoftware/birthday/commit/c0278edc3373e4fddda180db01848299cd77639f"
     },
     "stats": {
       "total": 242,
@@ -14,6 +14,63 @@
       "date": "2025-11-08"
     },
     "coverage": 91.89,
+    "test_count": 9,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "388e41200d52eed95ce3edd5350c8a4299c671e7",
+    "author": "Israel Antezana Rojas",
+    "commit": {
+      "date": "2025-11-11T01:19:58.000Z",
+      "message": "Refactoring: se extrae el metodo para obtener empleados cumpleañeros de archivo",
+      "url": "https://github.com/UCB-IngSoftware/birthday/commit/388e41200d52eed95ce3edd5350c8a4299c671e7"
+    },
+    "stats": {
+      "total": 28,
+      "additions": 16,
+      "deletions": 12,
+      "date": "2025-11-11"
+    },
+    "coverage": 92.31,
+    "test_count": 9,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "25e804461379635f8e4afad6dddcc9a3f667b5a9",
+    "author": "Israel Antezana Rojas",
+    "commit": {
+      "date": "2025-11-11T01:28:20.000Z",
+      "message": "Refactoring: move method a donde corresponde EmployeesRepository",
+      "url": "https://github.com/UCB-IngSoftware/birthday/commit/25e804461379635f8e4afad6dddcc9a3f667b5a9"
+    },
+    "stats": {
+      "total": 66,
+      "additions": 37,
+      "deletions": 29,
+      "date": "2025-11-11"
+    },
+    "coverage": 92.5,
+    "test_count": 9,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Israel Antezana Rojas",
+    "commit": {
+      "date": "2025-11-11T02:09:16.000Z",
+      "message": "Refactoring: se inyecta dependencia de employeeeRepository a BirthdayService",
+      "url": "https://github.com/UCB-IngSoftware/birthday/commit/HEAD"
+    },
+    "stats": {
+      "total": 30,
+      "additions": 16,
+      "deletions": 14,
+      "date": "2025-11-11"
+    },
+    "coverage": 92.86,
     "test_count": 9,
     "failed_tests": 0,
     "conclusion": "success"
