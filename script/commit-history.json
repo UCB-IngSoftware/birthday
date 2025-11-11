@@ -133,17 +133,36 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "a87f8521f4fa3d301987a401c0d8ad5f39368bc9",
     "author": "Israel Antezana Rojas",
     "commit": {
       "date": "2025-11-11T02:46:25.000Z",
       "message": "Refactoring: Se envian parametros de sendGreetings al constructor",
-      "url": "https://github.com/UCB-IngSoftware/birthday/commit/HEAD"
+      "url": "https://github.com/UCB-IngSoftware/birthday/commit/a87f8521f4fa3d301987a401c0d8ad5f39368bc9"
     },
     "stats": {
       "total": 47,
       "additions": 16,
       "deletions": 31,
+      "date": "2025-11-11"
+    },
+    "coverage": 93.62,
+    "test_count": 9,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Israel Antezana Rojas",
+    "commit": {
+      "date": "2025-11-11T02:47:11.000Z",
+      "message": "Refactoring: BirthdayService no tiene dependencias solo se inyectan",
+      "url": "https://github.com/UCB-IngSoftware/birthday/commit/HEAD"
+    },
+    "stats": {
+      "total": 2,
+      "additions": 0,
+      "deletions": 2,
       "date": "2025-11-11"
     },
     "coverage": 93.62,

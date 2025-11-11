@@ -306,9 +306,23 @@
     "testId": 7
   },
   {
-    "commitId": "HEAD",
+    "commitId": "a87f8521f4fa3d301987a401c0d8ad5f39368bc9",
     "commitName": "Refactoring: Se envian parametros de sendGreetings al constructor",
     "commitTimestamp": 1762829185935,
     "testId": 7
+  },
+  {
+    "numPassedTests": 9,
+    "failedTests": 0,
+    "numTotalTests": 9,
+    "timestamp": 1762829202827,
+    "success": true,
+    "testId": 8
+  },
+  {
+    "commitId": "HEAD",
+    "commitName": "Refactoring: BirthdayService no tiene dependencias solo se inyectan",
+    "commitTimestamp": 1762829232249,
+    "testId": 8
   }
 ]

@@ -1,5 +1,3 @@
-import { Employee } from "./Employee";
-
 export class BirthdayService {
   constructor(employeesRepository, greetingDelivery) {
     this.employeesRepository = employeesRepository;
