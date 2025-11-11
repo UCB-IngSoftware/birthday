@@ -3,9 +3,13 @@ import path from "path";
 import { Employee } from "./Employee";
 
 export class EmployeesRepository {
-  getEmployeesByBirthdate(ourDate, fileName) {
+  constructor(fileName) {
+    this.fileName = fileName;
+  }
+
+  getEmployeesByBirthdate(ourDate) {
     const data = fs.readFileSync(
-      path.resolve(__dirname, `${fileName}`), //`../${fileName}`),
+      path.resolve(__dirname, `${this.fileName}`), //`../${fileName}`),
       "UTF-8"
     );
 

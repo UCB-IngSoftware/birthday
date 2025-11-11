@@ -116,9 +116,79 @@
     "testId": 2
   },
   {
-    "commitId": "HEAD",
+    "commitId": "25e804461379635f8e4afad6dddcc9a3f667b5a9",
     "commitName": "Refactoring: move method a donde corresponde EmployeesRepository",
     "commitTimestamp": 1762824500548,
     "testId": 2
+  },
+  {
+    "numPassedTests": 6,
+    "failedTests": 3,
+    "numTotalTests": 9,
+    "timestamp": 1762825047132,
+    "success": false,
+    "testId": 3
+  },
+  {
+    "numPassedTests": 6,
+    "failedTests": 3,
+    "numTotalTests": 9,
+    "timestamp": 1762825122610,
+    "success": false,
+    "testId": 3
+  },
+  {
+    "numPassedTests": 8,
+    "failedTests": 1,
+    "numTotalTests": 9,
+    "timestamp": 1762825410273,
+    "success": false,
+    "testId": 3
+  },
+  {
+    "numPassedTests": 8,
+    "failedTests": 1,
+    "numTotalTests": 9,
+    "timestamp": 1762825756195,
+    "success": false,
+    "testId": 3
+  },
+  {
+    "numPassedTests": 8,
+    "failedTests": 1,
+    "numTotalTests": 9,
+    "timestamp": 1762825979763,
+    "success": false,
+    "testId": 3
+  },
+  {
+    "numPassedTests": 8,
+    "failedTests": 1,
+    "numTotalTests": 9,
+    "timestamp": 1762826005771,
+    "success": false,
+    "testId": 3
+  },
+  {
+    "numPassedTests": 9,
+    "failedTests": 0,
+    "numTotalTests": 9,
+    "timestamp": 1762826874327,
+    "success": true,
+    "testId": 3
+  },
+  {
+    "numPassedTests": 9,
+    "failedTests": 0,
+    "numTotalTests": 9,
+    "timestamp": 1762826927318,
+    "success": true,
+    "testId": 3
+  },
+  {
+    "commitId": "HEAD",
+    "commitName": "Refactoring: se inyecta dependencia de employeeeRepository a BirthdayService",
+    "commitTimestamp": 1762826956876,
+    "testId": 3
   }
 ]

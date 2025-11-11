@@ -1,15 +1,12 @@
 import { Employee } from "./Employee";
-import { EmployeesRepository } from "./EmployeesRepository";
 
 export class BirthdayService {
-  constructor() {}
+  constructor(employeesRepository) {
+    this.employeesRepository = employeesRepository;
+  }
 
-  sendGreetings(ourDate, fileName, smtpUrl, smtpPort, transport) {
-    const employeesRepository = new EmployeesRepository();
-    const employees = employeesRepository.getEmployeesByBirthdate(
-      ourDate,
-      fileName
-    );
+  sendGreetings(ourDate, smtpUrl, smtpPort, transport) {
+    const employees = this.employeesRepository.getEmployeesByBirthdate(ourDate);
     employees.forEach((employee) => {
       const message = {
         host: smtpUrl,
@@ -19,6 +16,7 @@ export class BirthdayService {
         subject: "Happy Birthday!",
         text: `Happy Birthday, dear ${employee.getFirstName()}!`,
       };
+      console.log("Aqui: " + transport);
       transport.sendMail(message);
     });
   }
