@@ -1,10 +1,9 @@
 import { Employee } from "./Employee";
-import { GreetingDelivery } from "./GreetingDelivery";
 
 export class BirthdayService {
-  constructor(employeesRepository) {
+  constructor(employeesRepository, greetingDelivery) {
     this.employeesRepository = employeesRepository;
-    this.greetingDelivery = new GreetingDelivery();
+    this.greetingDelivery = greetingDelivery;
   }
 
   sendGreetings(ourDate, smtpUrl, smtpPort, transport) {

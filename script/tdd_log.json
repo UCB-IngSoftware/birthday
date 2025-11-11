@@ -238,9 +238,39 @@
     "testId": 5
   },
   {
-    "commitId": "HEAD",
+    "commitId": "005e551da085f0b1b2c6ea4fa436c110f844cd79",
     "commitName": "Refactoring: move method a clase GreetingDelivery",
     "commitTimestamp": 1762827926879,
     "testId": 5
+  },
+  {
+    "numPassedTests": 6,
+    "failedTests": 3,
+    "numTotalTests": 9,
+    "timestamp": 1762828140278,
+    "success": false,
+    "testId": 6
+  },
+  {
+    "numPassedTests": 6,
+    "failedTests": 3,
+    "numTotalTests": 9,
+    "timestamp": 1762828221700,
+    "success": false,
+    "testId": 6
+  },
+  {
+    "numPassedTests": 9,
+    "failedTests": 0,
+    "numTotalTests": 9,
+    "timestamp": 1762828346618,
+    "success": true,
+    "testId": 6
+  },
+  {
+    "commitId": "HEAD",
+    "commitName": "Refactoring: se inyecta dependencia de GreetingDelivery a BirthdayService",
+    "commitTimestamp": 1762828407285,
+    "testId": 6
   }
 ]

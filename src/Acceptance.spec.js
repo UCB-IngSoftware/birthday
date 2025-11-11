@@ -2,6 +2,7 @@ import { OurDate } from "./OurDate";
 import { InMemoryTransport } from "./InMemoryTransport";
 import { BirthdayService } from "./BirthdayService";
 import { EmployeesRepository } from "./EmployeesRepository";
+import { GreetingDelivery } from "./GreetingDelivery";
 
 describe("Acceptance", () => {
   const SMTP_PORT = 25;
@@ -10,11 +11,16 @@ describe("Acceptance", () => {
   let birthdayService;
   let transport; // = new InMemoryTransport();
   let employeesRepository;
+  let greetingDelivery;
 
   beforeEach(() => {
     transport = new InMemoryTransport();
     employeesRepository = new EmployeesRepository("employee_data.txt");
-    birthdayService = new BirthdayService(employeesRepository);
+    greetingDelivery = new GreetingDelivery();
+    birthdayService = new BirthdayService(
+      employeesRepository,
+      greetingDelivery
+    );
   });
 
   it("base scenario", () => {
