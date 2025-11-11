@@ -8,9 +8,71 @@
     "testId": 0
   },
   {
-    "commitId": "HEAD",
+    "commitId": "c0278edc3373e4fddda180db01848299cd77639f",
     "commitName": "feat: birthday service",
     "commitTimestamp": 1762575411893,
     "testId": 0
+  },
+  {
+    "numPassedTests": 9,
+    "failedTests": 0,
+    "numTotalTests": 9,
+    "timestamp": 1762823218599,
+    "success": true,
+    "testId": 1
+  },
+  {
+    "numPassedTests": 6,
+    "failedTests": 3,
+    "numTotalTests": 9,
+    "timestamp": 1762823608668,
+    "success": false,
+    "testId": 1
+  },
+  {
+    "numPassedTests": 6,
+    "failedTests": 3,
+    "numTotalTests": 9,
+    "timestamp": 1762823627482,
+    "success": false,
+    "testId": 1
+  },
+  {
+    "numPassedTests": 6,
+    "failedTests": 3,
+    "numTotalTests": 9,
+    "timestamp": 1762823649759,
+    "success": false,
+    "testId": 1
+  },
+  {
+    "numPassedTests": 6,
+    "failedTests": 3,
+    "numTotalTests": 9,
+    "timestamp": 1762823916324,
+    "success": false,
+    "testId": 1
+  },
+  {
+    "numPassedTests": 6,
+    "failedTests": 3,
+    "numTotalTests": 9,
+    "timestamp": 1762823936310,
+    "success": false,
+    "testId": 1
+  },
+  {
+    "numPassedTests": 9,
+    "failedTests": 0,
+    "numTotalTests": 9,
+    "timestamp": 1762823961849,
+    "success": true,
+    "testId": 1
+  },
+  {
+    "commitId": "HEAD",
+    "commitName": "Refactoring: se extrae el metodo para obtener empleados cumpleañeros de archivo",
+    "commitTimestamp": 1762823999163,
+    "testId": 1
   }
 ]
