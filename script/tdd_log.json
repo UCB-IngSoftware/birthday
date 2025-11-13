@@ -618,9 +618,15 @@
     "testId": 11
   },
   {
-    "commitId": "HEAD",
+    "commitId": "f805bea5f6827e71ee2f94a0ff0812f4c5f588be",
     "commitName": "Refactoring: correccion de rutas y carpeta backend",
     "commitTimestamp": 1762995856861,
     "testId": 11
+  },
+  {
+    "commitId": "HEAD",
+    "commitName": "Feat: Se añade frontend para invocar API, se tuvo que habilitar CORS en backend",
+    "commitTimestamp": 1762998631526,
+    "testId": 12
   }
 ]

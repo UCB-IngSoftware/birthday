@@ -209,17 +209,36 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "f805bea5f6827e71ee2f94a0ff0812f4c5f588be",
     "author": "Israel Antezana Rojas",
     "commit": {
       "date": "2025-11-13T01:04:16.000Z",
       "message": "Refactoring: correccion de rutas y carpeta backend",
-      "url": "https://github.com/UCB-IngSoftware/birthday/commit/HEAD"
+      "url": "https://github.com/UCB-IngSoftware/birthday/commit/f805bea5f6827e71ee2f94a0ff0812f4c5f588be"
     },
     "stats": {
       "total": 77,
       "additions": 53,
       "deletions": 24,
+      "date": "2025-11-13"
+    },
+    "coverage": 93.75,
+    "test_count": 9,
+    "failed_tests": 1,
+    "conclusion": "failure"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Israel Antezana Rojas",
+    "commit": {
+      "date": "2025-11-13T01:50:31.000Z",
+      "message": "Feat: Se añade frontend para invocar API, se tuvo que habilitar CORS en backend",
+      "url": "https://github.com/UCB-IngSoftware/birthday/commit/HEAD"
+    },
+    "stats": {
+      "total": 2175,
+      "additions": 1824,
+      "deletions": 351,
       "date": "2025-11-13"
     },
     "coverage": 93.75,

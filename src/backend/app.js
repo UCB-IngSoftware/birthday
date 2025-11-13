@@ -1,4 +1,5 @@
 import express from "express";
+import cors from "cors";
 import { OurDate } from "./domain/OurDate.js";
 import { InMemoryTransport } from "./infrastructure/InMemoryTransport.js";
 import { BirthdayService } from "./services/BirthdayService.js";
@@ -18,6 +19,7 @@ let birthdayService = new BirthdayService(
 );
 
 const app = express();
+app.use(cors());
 const port = 3000;
 
 app.get("/", (req, res) => {
