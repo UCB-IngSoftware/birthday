@@ -190,12 +190,12 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "cf9d2d303fb382db0c60f7d07169656acdccece2",
     "author": "Israel Antezana Rojas",
     "commit": {
       "date": "2025-11-11T03:51:03.000Z",
       "message": "Refactoring: se anaden carpetas frontend y backend",
-      "url": "https://github.com/UCB-IngSoftware/birthday/commit/HEAD"
+      "url": "https://github.com/UCB-IngSoftware/birthday/commit/cf9d2d303fb382db0c60f7d07169656acdccece2"
     },
     "stats": {
       "total": 2,
@@ -207,5 +207,24 @@
     "test_count": 9,
     "failed_tests": 0,
     "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Israel Antezana Rojas",
+    "commit": {
+      "date": "2025-11-13T01:04:16.000Z",
+      "message": "Refactoring: correccion de rutas y carpeta backend",
+      "url": "https://github.com/UCB-IngSoftware/birthday/commit/HEAD"
+    },
+    "stats": {
+      "total": 77,
+      "additions": 53,
+      "deletions": 24,
+      "date": "2025-11-13"
+    },
+    "coverage": 93.75,
+    "test_count": 9,
+    "failed_tests": 1,
+    "conclusion": "failure"
   }
 ]

@@ -13,7 +13,6 @@ export class GreetingDelivery {
       subject: "Happy Birthday!",
       text: `Happy Birthday, dear ${employee.getFirstName()}!`,
     };
-    console.log("Aqui: " + this.transport);
     this.transport.sendMail(message);
   }
 }

@@ -1,17 +1,17 @@
 import fs from "fs";
 import path from "path";
-import { Employee } from "../domain/Employee";
+import { Employee } from "../domain/Employee.js";
 
+const BACKEND_DIR = path.resolve(process.cwd(), "src", "backend");
 export class EmployeesRepository {
   constructor(fileName) {
     this.fileName = fileName;
   }
 
   getEmployeesByBirthdate(ourDate) {
-    const data = fs.readFileSync(
-      path.resolve("../birthday/src/backend", `${this.fileName}`), //`../${fileName}`),
-      "UTF-8"
-    );
+    const filePath = path.resolve(BACKEND_DIR, this.fileName);
+
+    const data = fs.readFileSync(filePath, "utf-8");
 
     // split the contents by new line
     const lines = data.split(/\r?\n/);

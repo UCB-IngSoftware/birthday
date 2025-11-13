@@ -1,22 +1,15 @@
-#### Proyeto base para proyectos tddlab:
+#### Birthday Service
 
-#### Creado a partir de proyecto usado en IngSoftware: parcel-jest-base
+- Se tiene un backend y frontend
+- Tambien estructura de carpetas que siguen el patron hexagonal
 
-https://github.com/israelantezana/parcel-jest-base
+### Para ejecutar:
 
-#### Comandos creados en package json:
+Backend:
+Tener cuidado en ejecutar el backend desde la carpeta raiz del proyecto,
+ya que si se ejecuta desde otra carpeta se tiene un problema con las rutas y no encuentra el archivo.txt de empleados. Entonces:
 
-#### Para instalar las dependencias:
+$birthday> node ./src/backend/app.js
 
-npm install
-
-#### Comandos de uso:
-
-Ejecutar web-sever local parcel:
-npm start
-
-Ejecutar pruebas de unidad de forma continua --watch:
-npm test
-
-Ejecutar pruebas de unidad solo una vez:
-npm run test-once
+Para ejecutar las pruebas:
+$birthday> npm run test
